@@ -1,10 +1,3 @@
-"""One resumable seven-step AnyLung experiment. Uses the existing NIH splits.
-
-Default: DenseNet121 x baseline/generic/acquisition x seeds 7,42,99.
-No CheXpert images or labels are used for optimization or checkpoint selection.
-Run --self-test first, or --check-only to audit without starting training.
-"""
-
 import argparse
 import contextlib
 import hashlib
