@@ -19,3 +19,5 @@ The CheXpert subset is not the official test benchmark; its selection and label 
 Patient images and raw prediction CSVs are not included. Re-running the experiment requires separately obtained datasets, compatible dependencies, and the paths and checkpoints used by the source; this package is not a turnkey reproduction. See the experiment and supplement documentation for configuration and limitations.
 
 For judging, follow the fair's evidence-submission instructions.
+## Source provenance
+The opening module descriptions in `code/AnyLung_Seven_Step_Run.py` and the ZIP's `supplement/AnyLung_Overnight_Finish.py` were removed after the experiment. The current scripts are not byte-identical to the experiment-era versions, which remain in earlier Git history. Where evidence metadata identifies source hashes, compare them against the original versions rather than treating the edited files as exact hashed originals.
