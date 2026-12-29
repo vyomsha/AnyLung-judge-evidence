@@ -1,0 +1,451 @@
+{
+  "frozen_before_test_inference_utc": "2026-10-05T05:51:12.483545+00:00",
+  "record": {
+    "protocol_hash": "a356b079d34e72a6eacaf32d9c154c1907729ed874c29f5207c07bc35a3e0873",
+    "validation_sources": [
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\baseline_seed7_clean.csv",
+        "sha256": "48f37d0763b3c7f30dc8c57d122a4e82cc6424b4dfbf2b94c917469e81e2a5a7"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\baseline_seed42_clean.csv",
+        "sha256": "1eaaddc59c585e9368530b55617bd3df5ebba356858b435a120122fc0ca74ae9"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\baseline_seed99_clean.csv",
+        "sha256": "aade80e678ecc4cf95930b3f65b4a3794d0e1e2222a5004c484267c3d7037775"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\generic_seed7_clean.csv",
+        "sha256": "f2656bfc81fa69c8d5edee27f757679c250d15393976c084f53d68a32c5f1c03"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\generic_seed42_clean.csv",
+        "sha256": "bb5fe08a7e1963ded39a258023abeb2376ed444ec6ac88149ff475ebfac833f2"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\generic_seed99_clean.csv",
+        "sha256": "093b1df48fb40062305af850039a92d6d3392dce82222540276427af1fcfa531"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\acquisition_seed7_clean.csv",
+        "sha256": "c76632a1f92e5cf1263db501dd62b7058b796cf1f010b8442f72c5b97297fa9d"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\acquisition_seed42_clean.csv",
+        "sha256": "3aa22e357f8ccc1933c753899da2a4e9190f9475be7726578dea57524a319acc"
+      },
+      {
+        "path": "D:\\AnyLung-RX\\results\\isef_seven_step_v1\\predictions\\nih_val\\acquisition_seed99_clean.csv",
+        "sha256": "ede50517bd9dc0141bc8345d5d6110b615260a8c0a1a7d93d241b183a8360ad7"
+      }
+    ],
+    "thresholds": [
+      {
+        "arm": "baseline",
+        "seed": 7,
+        "label": "Atelectasis",
+        "threshold": 0.17101902,
+        "validation_f1": 0.40103492884864167,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 7,
+        "label": "Cardiomegaly",
+        "threshold": 0.19766296,
+        "validation_f1": 0.2913907284768212,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 7,
+        "label": "Effusion",
+        "threshold": 0.36578387,
+        "validation_f1": 0.5515114127082048,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 7,
+        "label": "Edema",
+        "threshold": 0.15938765,
+        "validation_f1": 0.28938906752411575,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 7,
+        "label": "Pneumothorax",
+        "threshold": 0.10071861,
+        "validation_f1": 0.32992700729927005,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 42,
+        "label": "Atelectasis",
+        "threshold": 0.17370623,
+        "validation_f1": 0.4170742552245442,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 42,
+        "label": "Cardiomegaly",
+        "threshold": 0.1576274,
+        "validation_f1": 0.3119266055045872,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 42,
+        "label": "Effusion",
+        "threshold": 0.30923063,
+        "validation_f1": 0.5477075588599752,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 42,
+        "label": "Edema",
+        "threshold": 0.16956373,
+        "validation_f1": 0.29080118694362017,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 42,
+        "label": "Pneumothorax",
+        "threshold": 0.120048515,
+        "validation_f1": 0.3162518301610542,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 99,
+        "label": "Atelectasis",
+        "threshold": 0.25419286,
+        "validation_f1": 0.4,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 99,
+        "label": "Cardiomegaly",
+        "threshold": 0.12456477,
+        "validation_f1": 0.29714285714285715,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 99,
+        "label": "Effusion",
+        "threshold": 0.23485549,
+        "validation_f1": 0.5503159941662615,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 99,
+        "label": "Edema",
+        "threshold": 0.16222237,
+        "validation_f1": 0.26666666666666666,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "baseline",
+        "seed": 99,
+        "label": "Pneumothorax",
+        "threshold": 0.10413697,
+        "validation_f1": 0.3079268292682927,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 7,
+        "label": "Atelectasis",
+        "threshold": 0.25233924,
+        "validation_f1": 0.4136604136604137,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 7,
+        "label": "Cardiomegaly",
+        "threshold": 0.15367731,
+        "validation_f1": 0.3157894736842105,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 7,
+        "label": "Effusion",
+        "threshold": 0.3162384,
+        "validation_f1": 0.5588697017268446,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 7,
+        "label": "Edema",
+        "threshold": 0.17656808,
+        "validation_f1": 0.3130434782608696,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 7,
+        "label": "Pneumothorax",
+        "threshold": 0.21086861,
+        "validation_f1": 0.3127035830618892,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 42,
+        "label": "Atelectasis",
+        "threshold": 0.15006806,
+        "validation_f1": 0.4089121887287025,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 42,
+        "label": "Cardiomegaly",
+        "threshold": 0.2064395,
+        "validation_f1": 0.3161764705882353,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 42,
+        "label": "Effusion",
+        "threshold": 0.19732381,
+        "validation_f1": 0.5448785638859557,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 42,
+        "label": "Edema",
+        "threshold": 0.21067326,
+        "validation_f1": 0.28651685393258425,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 42,
+        "label": "Pneumothorax",
+        "threshold": 0.18146738,
+        "validation_f1": 0.3440134907251265,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 99,
+        "label": "Atelectasis",
+        "threshold": 0.20948611,
+        "validation_f1": 0.3988245172124265,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 99,
+        "label": "Cardiomegaly",
+        "threshold": 0.083981924,
+        "validation_f1": 0.3076923076923077,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 99,
+        "label": "Effusion",
+        "threshold": 0.20424482,
+        "validation_f1": 0.5518630412890232,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 99,
+        "label": "Edema",
+        "threshold": 0.1524522,
+        "validation_f1": 0.25688073394495414,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "generic",
+        "seed": 99,
+        "label": "Pneumothorax",
+        "threshold": 0.110674776,
+        "validation_f1": 0.31896551724137934,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 7,
+        "label": "Atelectasis",
+        "threshold": 0.19832942,
+        "validation_f1": 0.4148085822465292,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 7,
+        "label": "Cardiomegaly",
+        "threshold": 0.2183338,
+        "validation_f1": 0.29842931937172773,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 7,
+        "label": "Effusion",
+        "threshold": 0.3309188,
+        "validation_f1": 0.5680272108843537,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 7,
+        "label": "Edema",
+        "threshold": 0.25194564,
+        "validation_f1": 0.27530364372469635,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 7,
+        "label": "Pneumothorax",
+        "threshold": 0.17521489,
+        "validation_f1": 0.34896810506566606,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 42,
+        "label": "Atelectasis",
+        "threshold": 0.15745379,
+        "validation_f1": 0.39577836411609496,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 42,
+        "label": "Cardiomegaly",
+        "threshold": 0.14240667,
+        "validation_f1": 0.3064516129032258,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 42,
+        "label": "Effusion",
+        "threshold": 0.21236436,
+        "validation_f1": 0.556020942408377,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 42,
+        "label": "Edema",
+        "threshold": 0.18837123,
+        "validation_f1": 0.2961038961038961,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 42,
+        "label": "Pneumothorax",
+        "threshold": 0.17320696,
+        "validation_f1": 0.3621533442088091,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 99,
+        "label": "Atelectasis",
+        "threshold": 0.17883685,
+        "validation_f1": 0.39745121465551575,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 99,
+        "label": "Cardiomegaly",
+        "threshold": 0.08664733,
+        "validation_f1": 0.29427792915531337,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 99,
+        "label": "Effusion",
+        "threshold": 0.22952515,
+        "validation_f1": 0.5527236381809095,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 99,
+        "label": "Edema",
+        "threshold": 0.15318002,
+        "validation_f1": 0.273972602739726,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      },
+      {
+        "arm": "acquisition",
+        "seed": 99,
+        "label": "Pneumothorax",
+        "threshold": 0.07332047,
+        "validation_f1": 0.29898403483309144,
+        "selected_on": "nih_val",
+        "objective": "max_F1_higher_threshold_ties"
+      }
+    ]
+  }
+}

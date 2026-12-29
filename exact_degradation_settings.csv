@@ -1,0 +1,20 @@
+name,family,level,parameters
+clean,clean,0,{}
+noise_s1,noise,1,{'sigma': 10}
+noise_s2,noise,2,{'sigma': 25}
+noise_s3,noise,3,{'sigma': 40}
+underexposure_s1,underexposure,1,"{'factor': 0.8, 'noise_sigma': 3}"
+underexposure_s2,underexposure,2,"{'factor': 0.55, 'noise_sigma': 8}"
+underexposure_s3,underexposure,3,"{'factor': 0.3, 'noise_sigma': 12}"
+overexposure_s1,overexposure,1,{'factor': 1.15}
+overexposure_s2,overexposure,2,{'factor': 1.45}
+overexposure_s3,overexposure,3,{'factor': 1.8}
+gaussian_blur_s1,gaussian_blur,1,{'kernel_size': 5}
+gaussian_blur_s2,gaussian_blur,2,{'kernel_size': 9}
+gaussian_blur_s3,gaussian_blur,3,{'kernel_size': 17}
+motion_blur_s1,motion_blur,1,{'kernel_size': 7}
+motion_blur_s2,motion_blur,2,{'kernel_size': 15}
+motion_blur_s3,motion_blur,3,{'kernel_size': 25}
+resolution_loss_s1,resolution_loss,1,{'small_size': 168}
+resolution_loss_s2,resolution_loss,2,{'small_size': 112}
+resolution_loss_s3,resolution_loss,3,{'small_size': 56}

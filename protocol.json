@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "root": "D:\\AnyLung-RX",
+  "arms": [
+    "baseline",
+    "generic",
+    "acquisition"
+  ],
+  "seeds": [
+    7,
+    42,
+    99
+  ],
+  "epochs": 3,
+  "train_batch": 32,
+  "eval_batch": 64,
+  "amp": false,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0001
+  },
+  "architecture": "DenseNet121 ImageNet1K_V1; five outputs; BCEWithLogitsLoss",
+  "checkpoint_selection": "minimum unaugmented NIH validation BCE; earlier epoch wins ties",
+  "threshold_selection": "maximum NIH validation F1 per label; higher threshold wins ties",
+  "shared_preprocessing": {
+    "size": [
+      224,
+      224
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "train_horizontal_flip": 0.5
+  },
+  "augmentation_probability": 0.65,
+  "operations_per_augmented_image": 1,
+  "acquisition_operations": [
+    "rotation_10deg",
+    "gaussian_blur",
+    "motion_blur",
+    "underexposure",
+    "overexposure",
+    "noise",
+    "low_contrast_haze",
+    "crop_edges",
+    "jpeg_compression",
+    "resolution_loss"
+  ],
+  "generic_operations": {
+    "affine": "degrees=10, translate=.05,.05, scale=.9,1.1",
+    "resized_crop": "224x224, scale=.85,1.0, ratio=.9,1.1",
+    "brightness_contrast": "brightness=.2, contrast=.2",
+    "gaussian_blur": "kernel=9, sigma=.1,2.0"
+  },
+  "severity_settings": {
+    "noise": [
+      {
+        "sigma": 10
+      },
+      {
+        "sigma": 25
+      },
+      {
+        "sigma": 40
+      }
+    ],
+    "underexposure": [
+      {
+        "factor": 0.8,
+        "noise_sigma": 3
+      },
+      {
+        "factor": 0.55,
+        "noise_sigma": 8
+      },
+      {
+        "factor": 0.3,
+        "noise_sigma": 12
+      }
+    ],
+    "overexposure": [
+      {
+        "factor": 1.15
+      },
+      {
+        "factor": 1.45
+      },
+      {
+        "factor": 1.8
+      }
+    ],
+    "gaussian_blur": [
+      {
+        "kernel_size": 5
+      },
+      {
+        "kernel_size": 9
+      },
+      {
+        "kernel_size": 17
+      }
+    ],
+    "motion_blur": [
+      {
+        "kernel_size": 7
+      },
+      {
+        "kernel_size": 15
+      },
+      {
+        "kernel_size": 25
+      }
+    ],
+    "resolution_loss": [
+      {
+        "small_size": 168
+      },
+      {
+        "small_size": 112
+      },
+      {
+        "small_size": 56
+      }
+    ]
+  },
+  "severity_images_per_dataset": 2000,
+  "bootstrap_repetitions": 1000,
+  "evaluation_seed": 20261004,
+  "ci_policy": "95% percentile; paired patient resampling plus separate matched seed+patient resampling",
+  "multiple_comparisons": "Pointwise exploratory intervals, not multiplicity-adjusted hypothesis tests",
+  "primary_summary": "NIH full-cohort equal-family mean moderate-degradation AUROC drop; acquisition minus comparator robustness benefit",
+  "prior_data_use": "Protocol locked before these reruns; historical test results have already been examined",
+  "data_hashes": {
+    "nih_train": "80622506271eaf42ca68ce2c72d99b788d2ef8cb03b211d7fd2c4aa6686fffd7",
+    "nih_val": "840d4acd495652d33b1a8798734970d99b0c19634d271ff16bf76ce75e624f01",
+    "nih_test": "793592366ca1cdb3a175dfcca9f61cb155ef54ebe9c0a7c210bc50b4768392eb",
+    "chexpert": "4d8de5d77407e9fc0c8200db4dfb5ee7596e7fc9d802bb20eea0a044cd529e49"
+  },
+  "script_sha256": "04353007343594df0d53c55e3f722ff38b811625e4274dd5e2866184ef9c32a0",
+  "degradation_code_sha256": "d0c18c6bb641b7197044017a2b371e37977d908b5f15f697af17a22c27d41f43"
+}
