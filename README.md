@@ -18,4 +18,4 @@ The CheXpert subset is not the official test benchmark; its selection and label 
 
 Patient images and raw prediction CSVs are not included. Re-running the experiment requires separately obtained datasets, compatible dependencies, and the paths and checkpoints used by the source; this package is not a turnkey reproduction. See the experiment and supplement documentation for configuration and limitations.
 
-This repository is private. A link alone does not grant access.
+For judging, follow the fair's evidence-submission instructions.
